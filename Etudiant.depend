@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1752666243 source:/home/apdy/Documents/Etudiant/etudiant.cpp
+	"etudiant.h"
+	<iostream>
+
+1752666016 /home/apdy/Documents/Etudiant/etudiant.h
+	<iostream>
+
+1752665798 source:/home/apdy/Documents/Etudiant/main.cpp
+	<iostream>
+	"etudiant.h"
+
